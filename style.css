@@ -1,0 +1,91 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: aliceblue;
+}
+
+#shopping-list {
+    width: 30vw;
+    height: fit-content;
+    padding: 20px 40px;
+    background-color: white;
+    box-shadow: 4px 4px 10px grey;
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.text-input {
+    font-size: 18px;
+    padding: 5px 10px;
+    width: 100%;
+    border-radius: 10px;
+    grid-column: span 2;
+}
+
+.btn {
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn-primary {
+    background-color: rgb(136, 198, 223);
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.btn-cancel {
+    background-color: rgb(204, 89, 89);
+}
+
+.btn:hover {
+    filter: brightness(95%);
+    cursor: pointer;
+}
+
+.add-item-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-content: center;
+    row-gap: 10px;
+}
+
+.high-priority {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+ul {
+    margin: 0px 30px;
+}
+
+.strikeout {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.priority {
+    font-weight: bold;
+    color: orange;
+}
